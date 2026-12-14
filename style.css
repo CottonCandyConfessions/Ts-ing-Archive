@@ -1291,3 +1291,217 @@ a:focus-visible {
   }
 
 }
+
+/* =========================================
+   FAMILY TREE — HTML COMPATIBILITY FIX
+   ========================================= */
+
+/* Parchment section */
+.genealogy {
+  position: relative;
+  padding: 105px 5% 90px;
+  overflow: hidden;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(
+      ellipse at 10% 20%,
+      rgba(255, 255, 255, 0.35),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 90% 80%,
+      rgba(171, 129, 70, 0.09),
+      transparent 36%
+    );
+  color: var(--ink);
+}
+
+.genealogy::before,
+.genealogy::after {
+  position: absolute;
+  right: 30px;
+  left: 30px;
+  height: 1px;
+  background: rgba(128, 96, 45, 0.3);
+  content: "";
+}
+
+.genealogy::before {
+  top: 24px;
+}
+
+.genealogy::after {
+  bottom: 24px;
+}
+
+/* Section heading */
+.section-heading {
+  max-width: 750px;
+  margin: 0 auto 70px;
+  text-align: center;
+}
+
+.dark-eyebrow {
+  color: var(--gold-dark);
+}
+
+.section-heading h2 {
+  margin-top: 12px;
+  color: var(--wine);
+  font-family: var(--display);
+  font-size: clamp(40px, 5vw, 62px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.section-description {
+  max-width: 500px;
+  margin: 17px auto 0;
+  color: var(--muted-ink);
+  font-size: 12px;
+  line-height: 2;
+}
+
+.heading-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 25px;
+  color: var(--gold-dark);
+}
+
+.heading-divider::before,
+.heading-divider::after {
+  width: 60px;
+  height: 1px;
+  background: var(--gold-dark);
+  content: "";
+  opacity: 0.6;
+}
+
+/* Marriage hearts */
+.union {
+  display: flex;
+  flex: 0 0 23px;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-dark);
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1;
+}
+
+.small-union {
+  flex: 0 0 auto;
+  margin: 7px 0;
+  font-size: 17px;
+}
+
+/* Person details */
+.person-years {
+  margin-top: 2px;
+  color: var(--gold-dark);
+  font-family: var(--serif);
+  font-size: 12px;
+  letter-spacing: 0.4px;
+}
+
+.featured-person h3 {
+  font-size: 36px;
+}
+
+/* Six descendant couples */
+.descendant-couple {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 15px 8px 13px;
+  border: 1px solid rgba(128, 96, 45, 0.3);
+  background: rgba(255, 255, 255, 0.18);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.descendant-couple:hover {
+  border-color: rgba(128, 96, 45, 0.7);
+  background: rgba(255, 255, 255, 0.38);
+}
+
+.descendant-couple .person {
+  min-width: 0;
+  width: 100%;
+}
+
+.descendant-couple .person h3 {
+  font-size: 25px;
+}
+
+.descendant-couple .person-title {
+  font-size: 6.5px;
+  letter-spacing: 1.1px;
+}
+
+.descendant-couple .person-years {
+  font-size: 11px;
+}
+
+/* Crown Prince emphasis */
+.descendant-couple:nth-child(3) .child-person h3 {
+  color: var(--gold-dark);
+}
+
+/* Tree note */
+.tree-note {
+  margin-top: 35px;
+  color: var(--gold-dark);
+  font-family: var(--serif);
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* Scroll instruction */
+.scroll-hint {
+  margin-top: 15px;
+  color: var(--gold-dark);
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 1.8px;
+  text-align: center;
+}
+
+/* Mobile adjustments */
+@media (max-width: 650px) {
+  .genealogy {
+    padding: 85px 20px 75px;
+  }
+
+  .section-heading {
+    margin-bottom: 50px;
+  }
+
+  .section-heading h2 {
+    font-size: 43px;
+  }
+
+  .tree-scroll {
+    margin-right: -20px;
+    margin-left: -20px;
+    width: calc(100% + 40px);
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .family-tree {
+    width: 1180px;
+    min-width: 1180px;
+  }
+}
+
