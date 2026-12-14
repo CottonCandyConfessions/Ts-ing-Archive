@@ -680,32 +680,16 @@ a:focus-visible {
   border-top: none;
 }
 
-.sibling-branch {
-  position: relative;
-  width: 100%;
-  margin-top: 43px;
-  padding-top: 28px;
-  border-top: none;
-}
-
-/* Horizontal line with a gap in the centre */
+/* Shortened horizontal family branch */
 .sibling-branch::after {
-  content: "";
   position: absolute;
   top: 0;
-  left: 0;
-  width: 100%;
+  left: 50%;
+  width: 88%;
   height: 1px;
-  background: linear-gradient(
-    to right,
-    var(--gold-dark) 0%,
-    var(--gold-dark) 47%,
-    transparent 47%,
-    transparent 53%,
-    var(--gold-dark) 53%,
-    var(--gold-dark) 100%
-  );
-  opacity: 0.65;
+  background: rgba(128, 96, 45, 0.65);
+  content: "";
+  transform: translateX(-50%);
 }
 
 /* Central vertical connector */
@@ -718,6 +702,7 @@ a:focus-visible {
   background: var(--gold-dark);
   content: "";
 }
+
 
 .descendant-grid {
   display: grid;
