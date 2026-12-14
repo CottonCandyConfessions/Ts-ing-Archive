@@ -674,12 +674,25 @@ a:focus-visible {
 
 .sibling-branch {
   position: relative;
-  width: 92%;
+  width: 100%;
   margin: 43px auto 0;
   padding-top: 28px;
-  border-top: 1px solid rgba(128, 96, 45, 0.65);
+  border-top: none;
 }
 
+/* Shortened horizontal family branch */
+.sibling-branch::after {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 88%;
+  height: 1px;
+  background: rgba(128, 96, 45, 0.65);
+  content: "";
+  transform: translateX(-50%);
+}
+
+/* Central vertical connector */
 .sibling-branch::before {
   position: absolute;
   top: -43px;
@@ -689,6 +702,7 @@ a:focus-visible {
   background: var(--gold-dark);
   content: "";
 }
+
 
 .descendant-grid {
   display: grid;
@@ -1438,9 +1452,8 @@ a:focus-visible {
   font-size: 11px;
 }
 
-/* Crown Prince emphasis */
 .descendant-couple:nth-child(3) .child-person h3 {
-  color: var(--gold-dark);
+  color: var(--wine);
 }
 
 /* Tree note */
@@ -1491,3 +1504,5 @@ a:focus-visible {
     min-width: 1180px;
   }
 }
+
+
