@@ -674,7 +674,8 @@ a:focus-visible {
 
 .sibling-branch {
   position: relative;
-  margin-top: 43px;
+  width: 92%;
+  margin: 43px auto 0;
   padding-top: 28px;
   border-top: 1px solid rgba(128, 96, 45, 0.65);
 }
@@ -752,8 +753,10 @@ a:focus-visible {
   line-height: 1;
 }
 
-.crown-prince h3 {
-  color: var(--gold-dark);
+/* Crown Prince — same text colour as the other siblings */
+
+.descendant-couple:nth-child(3) .child-person h3 {
+  color: var(--wine);
 }
 
 
