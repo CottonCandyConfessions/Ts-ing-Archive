@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#300b10">
+  <meta name="description" content="A companion archive for The Seasons of Our Becoming, documenting the imperial bloodlines, noble houses, ancient customs, and people of the T'sing Dynasty.">
+
+  <title>The Seasons of Our Becoming | Imperial Archives</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=IM+Fell+English:ital@0;1&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="effects-layer" aria-hidden="true">
+    <div id="petals"></div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-frame" aria-hidden="true"></div>
+
+      <div class="hero-content reveal">
+        <p class="masthead">
+          <span>❖</span>
+          <a href="https://cottoncandyconfessions.github.io/Imperial-archives/index.html">IMPERIAL ARCHIVES</a>
+          <span>❖</span>
+        </p>
+
+        <p class="eyebrow">THE OFFICIAL IMPERIAL RECORD</p>
+        <div class="hero-rule"></div>
+
+        <h1>The Seasons Of<br><em>Our Becoming</em></h1>
+
+        <p class="hero-subtitle">Chronicles of the T'sing Dynasty</p>
+
+        <p class="hero-description">
+          A companion archive for the fanfiction, documenting the imperial
+          bloodlines, noble houses, ancient customs, and the people whose
+          lives shape the fate of the realm.
+        </p>
+
+        <div class="year-mark">
+          <span>YEAR</span>
+          <strong>1650</strong>
+        </div>
+
+        <a class="explore-cue" href="#family-tree">
+          <span>❧</span> EXPLORE THE ARCHIVES <span>❧</span>
+        </a>
+      </div>
+
+      <span class="hero-side-script" aria-hidden="true">天命所归</span>
+      <span class="hero-corner-note">T'SING DYNASTY · IMPERIAL ERA</span>
+    </section>
+
+    <!-- IMPERIAL FAMILY TREE -->
+    <section class="genealogy paper-section" id="family-tree">
+      <div class="section-heading reveal">
+        <p class="eyebrow dark-eyebrow">THE IMPERIAL HOUSE</p>
+        <h2>The Imperial Lineage</h2>
+        <p class="section-description">
+          Three generations of the imperial family, their marriages,
+          and the branches that carry the dynasty forward.
+        </p>
+        <div class="heading-divider"><span>❖</span></div>
+      </div>
+
+      <div class="tree-scroll" tabindex="0" aria-label="Scrollable imperial family tree">
+        <div class="family-tree">
+
+          <!-- FIRST GENERATION -->
+          <p class="generation-label generation-one">FIRST GENERATION</p>
+
+          <div class="couple couple-ancestors">
+            <div class="person">
+              <span class="person-title">EMPEROR</span>
+              <h3>Xuányè</h3>
+              <span class="person-years">1572–1635</span>
+            </div>
+
+            <span class="union" aria-label="married">♡</span>
+
+            <div class="person">
+              <span class="person-title">EMPRESS DOWAGER</span>
+              <h3>Zhāowán</h3>
+              <span class="person-years">Born 1575 · Age 75</span>
+            </div>
+          </div>
+
+          <!-- DESCENT FROM THE FIRST COUPLE -->
+          <div class="descent descent-first" aria-hidden="true"></div>
+
+          <!-- SECOND GENERATION -->
+          <p class="generation-label generation-two">SECOND GENERATION</p>
+
+          <div class="couple couple-reigning">
+            <div class="person featured-person">
+              <span class="person-title">EMPEROR</span>
+              <h3>Jūnpol</h3>
+              <span class="person-years">Born 1598 · Age 52</span>
+            </div>
+
+            <span class="union" aria-label="married">♡</span>
+
+            <div class="person featured-person">
+              <span class="person-title">EMPEROR CONSORT</span>
+              <h3>Atápan</h3>
+              <span class="person-years">Born 1601 · Age 49</span>
+            </div>
+          </div>
+
+          <!-- DESCENT FROM THE SECOND COUPLE -->
+          <div class="descent descent-second" aria-hidden="true"></div>
+
+          <!-- THIRD GENERATION -->
+          <p class="generation-label generation-three">THIRD GENERATION</p>
+
+          <div class="sibling-branch" aria-hidden="true"></div>
+
+          <div class="descendant-grid">
+
+            <!-- NAMTÁN + RACHÁ -->
+            <article class="descendant-couple">
+              <div class="person child-person">
+                <span class="person-title">PRINCESS ROYALE</span>
+                <h3>Namtán</h3>
+                <span class="person-years">Born 1622 · Age 28</span>
+              </div>
+
+              <span class="union small-union">♡</span>
+
+              <div class="person partner-person">
+                <span class="person-title">PRINCESS CONSORT</span>
+                <h3>Rachá</h3>
+                <span class="person-years">Born 1625 · Age 25</span>
+              </div>
+            </article>
+
+            <!-- LIÚRUK + PANSHĀ -->
+            <article class="descendant-couple">
+              <div class="person child-person">
+                <span class="person-title">SECOND PRINCESS</span>
+                <h3>Liúruk</h3>
+                <span class="person-years">Born 1625 · Age 25</span>
+              </div>
+
+              <span class="union small-union">♡</span>
+
+              <div class="person partner-person">
+                <span class="person-title">DUCHESS</span>
+                <h3>Panshā</h3>
+                <span class="person-years">Born 1622 · Age 28</span>
+              </div>
+            </article>
+
+            <!-- NARAWÍT + PǓWIN -->
+            <article class="descendant-couple">
+              <div class="person child-person">
+                <span class="person-title">CROWN PRINCE</span>
+                <h3>Narawít</h3>
+                <span class="person-years">Born 1627 · Age 23</span>
+              </div>
+
+              <span class="union small-union">♡</span>
+
+              <div class="person partner-person">
+                <span class="person-title">PRINCE CONSORT</span>
+                <h3>Pǔwin</h3>
+                <span class="person-years">Born 1630 · Age 20</span>
+              </div>
+            </article>
+
+            <!-- TANÀT + HÓNG-SHI -->
+            <article class="descendant-couple">
+              <div class="person child-person">
+                <span class="person-title">SECOND PRINCE</span>
+                <h3>Tanàt</h3>
+                <span class="person-years">Born 1630 · Age 20</span>
+              </div>
+
+              <span class="union small-union">♡</span>
+
+              <div class="person partner-person">
+                <span class="person-title">PRINCE CONSORT</span>
+                <h3>Hóng-shi</h3>
+                <span class="person-years">Born 1631 · Age 19</span>
+              </div>
+            </article>
+
+            <!-- NATICHĀ + PATITǍ -->
+            <article class="descendant-couple">
+              <div class="person child-person">
+                <span class="person-title">THIRD PRINCESS</span>
+                <h3>Natichā</h3>
+                <span class="person-years">Born 1630 · Age 20</span>
+              </div>
+
+              <span class="union small-union">♡</span>
+
+              <div class="person partner-person">
+                <span class="person-title">LADY</span>
+                <h3>Patitǎ</h3>
+                <span class="person-years">Born 1631 · Age 19</span>
+              </div>
+            </article>
+
+            <!-- WÍLIAN + SUPÀ -->
+            <article class="descendant-couple">
+              <div class="person child-person">
+                <span class="person-title">THIRD PRINCE</span>
+                <h3>Wílian</h3>
+                <span class="person-years">Born 1632 · Age 18</span>
+              </div>
+
+              <span class="union small-union">♡</span>
+
+              <div class="person partner-person">
+                <span class="person-title">PRINCE CONSORT</span>
+                <h3>Supà</h3>
+                <span class="person-years">Born 1630 · Age 20</span>
+              </div>
+            </article>
+
+          </div>
+
+          <p class="tree-note">
+            The years shown are birth years, with ages reckoned in the year 1650.
+          </p>
+        </div>
+      </div>
+
+      <p class="scroll-hint">
+        ON SMALLER SCREENS, SCROLL SIDEWAYS TO FOLLOW THE LINEAGE →
+      </p>
+    </section>
+
+    <!-- FOUR ARCHIVE DESTINATIONS -->
+    <section class="archive-section paper-section" id="archives">
+      <div class="section-heading reveal">
+        <p class="eyebrow dark-eyebrow">EXPLORE THE RECORDS</p>
+        <h2>The Four Great Archives</h2>
+        <p class="section-description">
+          Choose a collection to explore its records, histories, and articles.
+        </p>
+        <div class="heading-divider"><span>❖</span></div>
+      </div>
+
+      <div class="archive-grid">
+
+        <a class="archive-card reveal" href="royal-household/index.html">
+          <span class="card-number">I</span>
+          <span class="card-icon">龍</span>
+          <p class="card-kicker">BLOODLINE & SUCCESSION</p>
+          <h3>The Royal<br>Household</h3>
+          <span class="card-rule"></span>
+          <p class="card-description">
+            The imperial family, its generations, consorts, marriages,
+            heirs, and succession.
+          </p>
+          <span class="card-link">ENTER THE HOUSEHOLD <span>↗</span></span>
+        </a>
+
+        <a class="archive-card reveal" href="noble-genealogy/index.html">
+          <span class="card-number">II</span>
+          <span class="card-icon">梅</span>
+          <p class="card-kicker">HERITAGE & ALLIANCES</p>
+          <h3>The Noble<br>Genealogy</h3>
+          <span class="card-rule"></span>
+          <p class="card-description">
+            The noble houses, ancestral lines, marriages, heirs,
+            and ties between families.
+          </p>
+          <span class="card-link">EXPLORE THE NOBILITY <span>↗</span></span>
+        </a>
+
+        <a class="archive-card reveal" href="laws-customs/index.html">
+          <span class="card-number">III</span>
+          <span class="card-icon">律</span>
+          <p class="card-kicker">LAW, RITUAL & TRADITION</p>
+          <h3>Laws, Customs<br>& Omegaverse</h3>
+          <span class="card-rule"></span>
+          <p class="card-description">
+            Marriage, inheritance, court ranks, secondary genders,
+            bonds, and imperial law.
+          </p>
+          <span class="card-link">READ THE RECORDS <span>↗</span></span>
+        </a>
+
+        <a class="archive-card reveal" href="the-realm/index.html">
+          <span class="card-number">IV</span>
+          <span class="card-icon">山</span>
+          <p class="card-kicker">LANDS & DIPLOMACY</p>
+          <h3>The Realm</h3>
+          <span class="card-rule"></span>
+          <p class="card-description">
+            The imperial palaces, royal residences, territories,
+            neighbouring states, and courtly world.
+          </p>
+          <span class="card-link">DISCOVER THE REALM <span>↗</span></span>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Scroll reveal
+    const revealElements = document.querySelectorAll(".reveal");
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (!reduceMotion && "IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      revealElements.forEach((element) => {
+        revealObserver.observe(element);
+      });
+    } else {
+      revealElements.forEach((element) => {
+        element.classList.add("is-visible");
+      });
+    }
+
+    // Falling plum blossoms
+    const petalContainer = document.getElementById("petals");
+    const petalSymbols = ["✿", "❀", "✧"];
+    let petalInterval;
+
+    function createPetal() {
+      if (!petalContainer || reduceMotion || document.hidden) return;
+
+      const petal = document.createElement("span");
+      petal.className = "floating-petal";
+      petal.textContent = petalSymbols[
+        Math.floor(Math.random() * petalSymbols.length)
+      ];
+
+      petal.style.left = `${Math.random() * 100}vw`;
+      petal.style.fontSize = `${10 + Math.random() * 10}px`;
+      petal.style.animationDuration = `${16 + Math.random() * 12}s`;
+      petal.style.setProperty(
+        "--drift",
+        `${Math.random() * 120 - 60}px`
+      );
+
+      petalContainer.appendChild(petal);
+      petal.addEventListener("animationend", () => petal.remove(), {
+        once: true
+      });
+    }
+
+    if (!reduceMotion) {
+      for (let i = 0; i < 5; i++) {
+        setTimeout(createPetal, i * 1500);
+      }
+
+      petalInterval = setInterval(createPetal, 2600);
+
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden && petalInterval) {
+          clearInterval(petalInterval);
+        } else if (!document.hidden && !reduceMotion) {
+          petalInterval = setInterval(createPetal, 2600);
+        }
+      });
+    }
+  </script>
+</body>
+</html>
